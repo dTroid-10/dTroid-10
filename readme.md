@@ -100,22 +100,23 @@ Fun Fact:
 
 ---
 
-# 🚀 What I'm Doing
+# 🚀 Current Mission
+
+<img align="right" width="320" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
 - 🔭 Building scalable backend applications
 
 - 🌱 Learning **Spring Boot**, **Microservices**, **Docker**
 
-- 💻 Developing using **ASP.NET Core**
+- 💻 Developing enterprise applications using **ASP.NET Core**
 
-- 🧠 Exploring **Artificial Intelligence**
+- 🤖 Exploring **Artificial Intelligence**
 
-- 📚 Improving **System Design**
+- 🗄️ Designing optimized PostgreSQL databases
 
-- 🗄️ Working with PostgreSQL & SQL
+- ⚡ Writing clean and maintainable code
 
-- ⚡ Passionate about backend performance
-
+- 🚀 Always learning something new
 ---
 
 # 🧊 Tech Arsenal
@@ -181,18 +182,16 @@ Fun Fact:
 
 ---
 
-# 🌠 Philosophy
+# 🌌 Engineering Philosophy
 
-<div align="center">
+<img align="right" width="300" src="https://media.giphy.com/media/xTiTnxpQ3ghPiB2Hp6/giphy.gif">
 
-> **"Code is not just written to make computers work; it's written to make ideas come alive."**
+> *"Great software isn't just code that works—it's code that is maintainable, scalable, and meaningful."*
 
-</div>
+### I believe in:
 
----
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212897597-03c6b99e-1514-4b3e-8f3b-5d9c4d2cb7f1.gif" width="100%">
-
-</div>
+- 💎 Clean Architecture
+- 🚀 Performance First
+- 📚 Continuous Learning
+- 🤝 Collaboration
+- ⚡ Simplicity over Complexity
